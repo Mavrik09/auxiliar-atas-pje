@@ -22,20 +22,6 @@ Extensão Chrome de produtividade para **conciliadores e mediadores** que atuam 
 
 ---
 
-## Instalação local (modo desenvolvedor)
-
-1. Clone ou baixe este repositório:
-   ```bash
-   git clone https://github.com/maysondamasceno74/auxiliar-atas-pje.git
-   ```
-2. Abra o Chrome e acesse `chrome://extensions/`
-3. Ative o **Modo do desenvolvedor** (canto superior direito)
-4. Clique em **Carregar sem compactação** (*Load unpacked*)
-5. Selecione a pasta `extensao_pje_atas_v2_clean`
-6. A extensão aparecerá na barra de ferramentas do Chrome
-
----
-
 ## Como usar
 
 1. Acesse o PJe e abra um processo
