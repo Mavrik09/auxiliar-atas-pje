@@ -1,7 +1,7 @@
 # Auxiliar de Atas PJe
 
 Extensão Chrome de produtividade para **conciliadores e mediadores** que atuam no sistema PJe (Processo Judicial Eletrônico). Captura automaticamente os dados do processo e gera atas, termos de acordo e cláusulas a partir de modelos personalizáveis.
-
+ 
 ---
 
 ## Funcionalidades
